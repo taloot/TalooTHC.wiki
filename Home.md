@@ -1,6 +1,6 @@
 Welcome to the TalooTHC wiki!
 
 gui
-![BASE PWM](https://ibb.co/hFLwCYN)
+![](https://imgur.com/O1PLidr)
 
 ![CAPACITANCE ](https://ibb.co/Jkxc126)
